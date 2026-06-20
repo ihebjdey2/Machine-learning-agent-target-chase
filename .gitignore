@@ -1,0 +1,39 @@
+# Unity generated folders
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+.vs/
+
+# Visual Studio / Rider / IDE files
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# Unity cache and backups
+*.pidb.meta
+*.suo
+*.tmp
+*.log
+*.apk
+*.aab
+
+# Python virtual environment
+venv/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
